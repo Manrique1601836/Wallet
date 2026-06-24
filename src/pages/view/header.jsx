@@ -10,7 +10,7 @@ export default function Header(){
             </div>
 
             <div className="centerTitle">
-                <h1>BILLETERA DIGITAL</h1>
+                <h1> WALLET </h1>
             </div>
 
             <div className="newNot">
