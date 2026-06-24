@@ -1,0 +1,9 @@
+:root{
+    --bg-base: #500f0f;
+    --bg-letBase: #e2e0e0;
+    --bg-letFoot: #faefef;
+}
+
+.dark{
+    --bg-base: black;
+}
