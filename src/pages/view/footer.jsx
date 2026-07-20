@@ -6,37 +6,50 @@ import { UserRound } from 'lucide-react';
 
 import Tranferir from '../../components/transferir/Tranferir';
 import Aumentar from '../../components/Aumentar/Aumentar';
+import { NavLink } from 'react-router-dom';
 
 export default function Footer(){
     return(
         <div className="footer">
 
             <div className="button-hea">
+                
                 <Aumentar/>
                 <Tranferir/>
+
             </div>
 
             <div className="button-foot">
                 <div className="home">
-                    <House/>
-                    <p>Inicio</p>
+                    <NavLink to="/" className="home">
+                        <House/>
+                        {/* <p>Inicio</p> */}
+                    </NavLink>
                 </div>
 
                 <div className="Stads">
-                    <ChartNoAxesCombined/>
-                    <p>Estadisticas</p>
+                    <NavLink to="/estadisticas" className="home">
+                        <ChartNoAxesCombined/>
+                        {/* <p>Estadisticas</p> */}
+                    </NavLink>
                 </div>
 
                 <div className="key">
-                    <KeyboardMusic/>
-                    <p>Tarjeta</p>
+                    <NavLink to="/tarjeta" className="home">
+                        <KeyboardMusic/>
+                        {/* <p>Tarjeta</p> */}
+                    </NavLink>
                 </div>
 
                 <div className="perfil">
-                    <UserRound/>
-                    <p>Perfil</p>
+                    <NavLink to="/perfil" className="home">
+                        <UserRound/>
+                        {/* <p>Perfil</p> */}
+                    </NavLink>
                 </div>
             </div>
+
+
 
         </div>
     )

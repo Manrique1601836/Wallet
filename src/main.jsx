@@ -6,9 +6,11 @@ import View from './View'
 import "./style/estructura.css"
 import "./style/color.css"
 import "./style/boton.css"
+import "./style/page.css"
+import Router from './pages/router'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <View />
+    <Router />
   </StrictMode>,
 )

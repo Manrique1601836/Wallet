@@ -73,3 +73,36 @@
     border-radius: 10px;
     margin-bottom: 1rem;
 }
+
+/* icono de menu */
+
+.header button{
+    border:  none;
+    background-color: var(--bg-base);
+    color: var(--bg-letBase);
+}
+.menubar{
+    position: fixed;
+    /* background-color: rgba(0, 0, 0, 0.4); */
+    background-color: var(--bg-letBase);
+    width: 100%;
+    height: 100dvh;
+    z-index: 999;
+}
+.menubar ul{
+    width: 100%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.menubar ul li{
+    padding: 1.5rem 0;
+    text-align: center;
+    /* background-color: var(--bg-letFoot); */
+}
+.menubar ul li a{
+    color: var(--bg-Letra);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}

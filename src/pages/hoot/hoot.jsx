@@ -1,6 +1,7 @@
 
 import Dolar from "../../assets/dolar.jpg"
 
+
 export default function Hoot(){
     return(
         <div className="hoot">

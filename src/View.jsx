@@ -5,6 +5,8 @@ import Hoot from "./pages/hoot/hoot";
 import Saldo from "./components/verSaldo/Saldo";
 import Movimientos from "./components/verMovimientos/Movimientos";
 
+import { Outlet } from "react-router-dom";
+
 export default function View(){
     return(
         <>
@@ -12,7 +14,7 @@ export default function View(){
                 <Header/>
             </header>
             <main>
-                <Hoot/>
+                <Outlet/>
             </main>
             <div className="botonesAction">
                 <Saldo/>
