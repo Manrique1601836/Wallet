@@ -1,6 +1,8 @@
 
 /** iconos del menu */
-import { Menu } from 'lucide-react';
+// import { Menu } from 'lucide-react';
+import { Moon } from 'lucide-react';
+import { Sun } from 'lucide-react';
 import { X } from 'lucide-react';
 
 /** iconos de notificacion */
@@ -13,14 +15,14 @@ import MenuBar from '../../components/menu/menu';
 
 export default function Header(){
 
-    const [ menu , serMenu ] = useState(false)
+    const [ mode , setMode ] = useState(false)
     const [ notificacion , setNotificacion ] = useState(false)
 
     return(
         <>
             <div className="header">
-                <button className="menu" onClick={()=> serMenu(!menu)}>
-                    { menu ? <X/> : <Menu/>}
+                <button className="menu" onClick={()=> setMode(!mode)}>
+                    { mode ? <Moon/> : <Sun/>}
                 </button>
 
                 <div className="centerTitle">
@@ -32,7 +34,8 @@ export default function Header(){
                 </button>
             </div>
 
-            { menu &&  <MenuBar/>}
+            /**  notificacion */
+            {/* { menu &&  <MenuBar/>} */}
         </>
     )
 }

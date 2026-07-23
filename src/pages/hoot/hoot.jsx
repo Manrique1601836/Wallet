@@ -8,6 +8,7 @@ export default function Hoot(){
             <img src={Dolar} alt="presentacion-dolar" 
                 className="img-hoot"
             />
+            
         </div>
     )
 }
