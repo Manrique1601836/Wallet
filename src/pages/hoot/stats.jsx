@@ -8,19 +8,23 @@ export default function Stats(){
 
     return(
         <div className="hoot">
-            <h1>Movimientos</h1>
+            <div className="hoot-stats">
+                <p>Movimientos</p>
 
-            {movimientos.map((movimiento) => (
-                <div key={movimiento.id}>
-                    <p>Monto: {movimiento.monto}</p>
-                    <p>Tipo: {movimiento.tipo}</p>
-                    <p>Nombre: {movimiento.nombre}</p>
-                    <p>Descripción: {movimiento.descripcion}</p>
-                    <p>Fecha: {movimiento.fecha}</p>
-                </div>
-            ))} 
+                <ul>
+                    {movimientos.map((movimiento) => (
+                        <li key={movimiento.id}>
+                            <p><strong>Monto: </strong>{movimiento.monto}</p>
+                            <p><strong>Tipo: </strong> {movimiento.tipo}</p>
+                            <p><strong>Nombre: </strong>{movimiento.nombre}</p>
+                            <p><strong>Descripción: </strong>{movimiento.descripcion}</p>
+                            <p><strong>Fecha: </strong>{movimiento.fecha}</p>
+                        </li>
+                    ))} 
+                </ul>
 
 
+            </div>
         </div>
     )
 

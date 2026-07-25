@@ -9,7 +9,7 @@ import { X } from 'lucide-react';
 import { BellRing } from 'lucide-react';
 import { BellOff } from 'lucide-react';
 
-import { useState } from 'react';
+import { useState , useEffect } from 'react';
 
 import MenuBar from '../../components/menu/menu';
 
@@ -17,6 +17,14 @@ export default function Header(){
 
     const [ mode , setMode ] = useState(false)
     const [ notificacion , setNotificacion ] = useState(false)
+
+    useEffect(() => {
+        if (mode) {
+            document.body.classList.add("dark");
+        } else {
+            document.body.classList.remove("dark");
+        }
+    }, [mode]);
 
     return(
         <>

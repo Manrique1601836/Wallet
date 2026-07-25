@@ -1,9 +1,21 @@
 
+import Luffy  from "../../assets/luffy.jpeg"
+
 export default function Profile(){
 
     return(
         <div className="hoot">
-            <h1>Profile</h1>
+            <div className="hoot-profile">
+                <p>Perfil</p>
+                <div className="perfil">
+                    <img src={Luffy} alt="luffy" />
+                    <div className="perfil-descripcion">
+                        <p><strong>Monkey D. Luffy</strong></p>
+                        <p>20 AÑOS</p>
+                        <p><strong>Rey Pirata</strong></p>
+                    </div>
+                </div>
+            </div>
         </div>
     )
 

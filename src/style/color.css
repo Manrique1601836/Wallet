@@ -2,9 +2,18 @@
     --bg-base: #500f0f;
     --bg-Letra: #000000;
     --bg-letBase: #e2e0e0;
-    --bg-letFoot: #faefef;
+    --bg-letFoot: #e2e0e0;
+    --bg-fondo: #fff5f5;
 }
 
 .dark{
-    --bg-base: black;
+    --bg-base: #500f0f;
+    --bg-Letra: #ffffff;
+    --bg-letBase: #e2e0e0;
+    --bg-letFoot: #e2e0e0;
+    --bg-fondo: #0c0c0c;
+}
+body{
+    background-color: var(--bg-fondo);
+    color: var(--bg-Letra);
 }

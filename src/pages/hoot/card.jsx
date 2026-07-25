@@ -10,8 +10,10 @@ export default function Card(){
 
     return(
         <div className="hoot">
-            <h1>Cardz</h1>  
-            {money}
+            <div className="hoot-card">
+                <p>Saldo Actual</p>
+                <h1>{money}</h1>
+            </div>
         </div>
     )
 
