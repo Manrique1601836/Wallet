@@ -8,7 +8,7 @@ export default function Profile(){
             <div className="hoot-profile">
                 <p>Perfil</p>
                 <div className="perfil">
-                    <img src={Luffy} alt="luffy" />
+                    <img src={Luffy} alt="luffy" className="img-luffy"/>
                     <div className="perfil-descripcion">
                         <p><strong>Monkey D. Luffy</strong></p>
                         <p>20 AÑOS</p>

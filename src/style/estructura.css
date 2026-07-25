@@ -53,7 +53,6 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-around;
-    background-color: var(--bg-letBase);
 }
 .button-foot{
     width: 100%;
@@ -170,4 +169,9 @@ ul li{
     align-items: center;
     justify-content: center;
     gap: .5rem;
+}
+
+.img-luffy{
+    width: 100%;
+    padding: 1rem;
 }
